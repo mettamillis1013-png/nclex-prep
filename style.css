@@ -1,0 +1,16 @@
+*{margin:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#070714;color:white;padding:24px}
+.app{max-width:760px;margin:auto}
+h1{font-size:44px;margin-bottom:8px}
+#progress{opacity:.7;margin-bottom:20px}
+.cards{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);
+border-radius:24px;padding:28px}
+#category{color:#a78bfa;letter-spacing:2px;margin-bottom:12px}
+#choices{display:grid;gap:12px;margin:20px 0}
+.choice{text-align:left;padding:16px;border-radius:14px;border:1px solid #444;
+background:#111;color:white;cursor:pointer}
+.choice.correct{background:#14532d}.choice.wrong{background:#7f1d1d}
+#next-button{background:white;color:black;border:0;padding:14px 22px;
+border-radius:999px;font-weight:bold;cursor:pointer}
+#rationale{margin:18px 0;line-height:1.5}
+#next-button{margin-top:10px}
